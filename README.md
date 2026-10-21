@@ -32,3 +32,14 @@ Set-Service -Name "iphlpsvc" -StartupType Disabled
 To update to a newer version of apache manually without running the script after you already have it all working, download the latest Apache for win64, unzip the folder, stop the server from running, and delete ONLY the old folders "bin", "include", "lib", and "modules" and replace them with the folders from the new Apache folder you just downloaded, then re-start the server.
 
 The folders for Apache version 2.4.68 can be found in [this zip file](version_updates_folders_apache_2.4.68.zip)
+
+
+## October 21, 2026 PHP patch
+
+1. stop your web server
+2. download VS17 x64 Thread Safe .zip(php-8.5.12-Win32-vs17-x64.zip) from [www.php.net](https://www.php.net)
+3. make a backup of the whole PHP folder at local-web-server/PHP somewhere else where it's easy to find
+4. Delete everything in the PHP file and replace with the contents of the downloaded .zip
+4. copy the file php.ini from the backup to the main PHP folder
+5. restart the web server and test
+6. if you plan to install more servers make sure to have the updated .bat with correct .zip for PHP

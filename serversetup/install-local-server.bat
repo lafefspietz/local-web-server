@@ -24,8 +24,8 @@ if not exist "%SETUP_DIR%httpd-2.4.68-260610-Win64-VS18.zip" (
     pause
     exit /b
 )
-if not exist "%SETUP_DIR%php-8.5.6-Win32-vs17-x64.zip" (
-    echo [ERROR] Missing 'php-8.5.6-Win32-vs17-x64.zip' in this folder!
+if not exist "%SETUP_DIR%php-8.5.12-Win32-vs17-x64.zip" (
+    echo [ERROR] Missing 'php-8.5.12-Win32-vs17-x64.zip' in this folder!
     pause
     exit /b
 )
@@ -52,7 +52,7 @@ xcopy "%SERVER_ROOT%\temp_apache\Apache24\*" "%APACHE_DIR%\" /E /I /Y >nul
 rmdir /S /Q "%SERVER_ROOT%\temp_apache"
 
 echo Extracting PHP 8.5.6...
-powershell -Command "Expand-Archive -Path '%SETUP_DIR%php-8.5.6-Win32-vs17-x64.zip' -DestinationPath '%PHP_DIR%' -Force"
+powershell -Command "Expand-Archive -Path '%SETUP_DIR%php-8.5.12-Win32-vs17-x64.zip' -DestinationPath '%PHP_DIR%' -Force"
 
 echo Downloading Secure SSL CA Certificate Bundle...
 powershell -Command "[Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12; Invoke-WebRequest -UseBasicParsing -Uri 'https://curl.se' -OutFile '%PHP_DIR%\cacert.pem'"
