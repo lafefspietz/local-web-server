@@ -33,6 +33,11 @@ To update to a newer version of apache manually without running the script after
 
 The folders for Apache version 2.4.68 can be found in [this zip file](version_updates_folders_apache_2.4.68.zip)
 
+## November, 2026 Update Apache 
+
+1. stop server
+2. download httpd-2.4.71-261112-Win64-VS18.zip from [https://www.apachelounge.com/download/](https://www.apachelounge.com/download/)
+3. replace the bin, include, lib and modules folders with new ones
 
 ## October 21, 2026 PHP patch
 
